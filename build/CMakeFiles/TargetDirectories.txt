@@ -1,0 +1,7 @@
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/atm.dir
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/auction_system.dir
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/clock.dir
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/meetup.dir
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/underground_system.dir
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/edit_cache.dir
+/home/jplayer0/tarea3corte/ejercicios_1/build/CMakeFiles/rebuild_cache.dir

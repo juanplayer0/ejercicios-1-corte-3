@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/auction_system.dir/auction_system.cpp.o -o auction_system 
